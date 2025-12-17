@@ -6,7 +6,7 @@ TODO
 
 ### Megumi
 
-TODO
+- Mahoraga as a self-destruct finishing move
 
 ### Yuji/Sukuna
 
@@ -55,6 +55,10 @@ TODO
 - Allows us to use all sorts of special curses from the show as one-off moves
 
 ### Hakari
+
+TODO
+
+### Naoya
 
 TODO
 
